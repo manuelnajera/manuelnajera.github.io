@@ -31,7 +31,11 @@ export default function Header() {
 
   const switchLang = (lang) => {
     i18n.changeLanguage(lang)
-    localStorage.setItem('i18nextLng', lang)
+    try {
+      localStorage.setItem('i18nextLng', lang)
+    } catch {
+      // Not remembered between visits
+    }
     navigate(lang === 'es' ? '/es' : '/')
   }
 

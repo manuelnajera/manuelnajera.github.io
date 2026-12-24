@@ -2,9 +2,18 @@ import { createContext, useContext, useState, useEffect } from 'react'
 
 const ThemeContext = createContext()
 
+// localStorage throws when the browser blocks site data
+function savedTheme() {
+  try {
+    return localStorage.getItem('theme')
+  } catch {
+    return null
+  }
+}
+
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(() => {
-    const saved = localStorage.getItem('theme')
+    const saved = savedTheme()
     if (saved) return saved
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
   })
@@ -12,7 +21,11 @@ export function ThemeProvider({ children }) {
   // Apply data-theme attribute and persist
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
-    localStorage.setItem('theme', theme)
+    try {
+      localStorage.setItem('theme', theme)
+    } catch {
+      // Not remembered between visits
+    }
   }, [theme])
 
   // Track system preference changes (only when no manual override)
@@ -20,7 +33,7 @@ export function ThemeProvider({ children }) {
     const mq = window.matchMedia('(prefers-color-scheme: dark)')
     const handleChange = (e) => {
       // Only follow system if user hasn't manually chosen
-      if (!localStorage.getItem('theme')) {
+      if (!savedTheme()) {
         setTheme(e.matches ? 'dark' : 'light')
       }
     }

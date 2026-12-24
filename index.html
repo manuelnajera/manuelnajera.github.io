@@ -16,7 +16,10 @@
     <script>
       // Set theme before React loads — prevents flash of wrong theme
       ;(function () {
-        var saved = localStorage.getItem('theme')
+        var saved = null
+        try {
+          saved = localStorage.getItem('theme')
+        } catch (e) {}
         var pref = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
         document.documentElement.setAttribute('data-theme', pref)
       })()
