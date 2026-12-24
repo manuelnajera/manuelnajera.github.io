@@ -58,7 +58,7 @@ public/
 |---|---------|-------------|
 | 01 | Hero | Full-viewport 3D scene, annotation text chips, typewriter role cycling |
 | 02 | About | Story + animated timeline (civil engineering → software) |
-| 03 | Projects | InsumosDentalesChiapas (IN PRODUCTION) + DeltaVis — real systems |
+| 03 | Projects | InsumosDentalesChiapas (IN PRODUCTION) + DeltaVis (IN DEVELOPMENT) — real systems |
 | 04 | Stack | Three rows of skill tags with scroll-entry glow |
 | 05 | Contact | LinkedIn + email CTAs |
 

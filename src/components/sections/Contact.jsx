@@ -62,14 +62,6 @@ export default function Contact() {
           >
             github.com/manuelnajera ↗
           </a>
-          <a
-            href="https://deltavis.app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-text transition-colors"
-          >
-            deltavis.app ↗
-          </a>
         </div>
       </div>
     </section>
