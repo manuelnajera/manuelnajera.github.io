@@ -18,10 +18,10 @@
   "about": {
     "label": "02 / Sobre mí",
     "pullQuote": "Ingeniero civil que cruzó al mundo del software.",
-    "bio": "Pasé años construyendo infraestructura de carreteras — gestión de activos viales, supervisión de obras, coordinación de mantenimiento. Luego empecé a automatizar el papeleo con VBA, y después a construir las herramientas que la industria realmente necesitaba.\n\nHoy tengo cuatro sistemas en desarrollo activo o producción: una plataforma de comercio dental que procesa más de 300 compras diarias con una terminal de pago física; una óptica con WebXR y prueba 3D de lentes; una plataforma 3D de monitoreo de construcción con apps nativas para iOS y Android; y una utilidad macOS distribuida fuera del App Store. Web, WebXR, iOS, Android, macOS — construido desde cero, no ensamblado con plantillas.\n\nLa formación en ingeniería civil no es anecdótica. Es por eso que construyo software que funciona en el mundo físico.",
+    "bio": "Pasé años construyendo infraestructura de carreteras — gestión de activos viales, supervisión de obras, coordinación de mantenimiento. Luego empecé a automatizar el papeleo con VBA, y después a construir las herramientas que la industria realmente necesitaba.\n\nHoy tengo dos sistemas de clientes en producción y dos productos propios en desarrollo: una plataforma de comercio dental que registra más de 300 ventas al día en tienda; una óptica en línea con POS multi-sucursal y expedientes de clientes, con probador 3D en desarrollo; una utilidad para macOS de próximo lanzamiento; y una plataforma 3D de monitoreo de construcción en la que trabajo por mi cuenta. Web, 3D, iOS, Android, macOS — construido desde cero, no ensamblado con plantillas.\n\nLa formación en ingeniería civil no es anecdótica. Es por eso que construyo software que funciona en el mundo físico.",
     "timeline": [
       {
-        "period": "2015–2017",
+        "period": "2015–2018",
         "role": "Asistente de Ingeniería Eléctrica",
         "description": "Dibujo en AutoCAD, estimación de costos, apoyo en campo"
       },
@@ -31,39 +31,36 @@
         "description": "Gestión de activos viales, coordinación de mantenimiento, automatización VBA"
       },
       {
-        "period": "2022–2025",
+        "period": "2021–2024",
         "role": "Analista de Datos Remoto, TELUS International",
         "description": "Calidad y análisis de datos para clientes internacionales"
       },
       {
         "period": "2025–presente",
         "role": "Desarrollador Full-Stack Freelance",
-        "description": "Sistemas de producción para distribución dental, óptica y programas de alfabetización — web, WebXR y móvil"
-      },
-      {
-        "period": "2026–presente",
-        "role": "Fundador, DeltaVis",
-        "description": "Plataforma 3D de monitoreo de construcción — app web + captura nativa iOS y Android"
+        "description": "Tiendas en línea, punto de venta y pagos para distribución dental y óptica"
       },
       {
         "period": "2026–presente",
         "role": "Desarrollador Independiente, ScreenBoundary",
-        "description": "Utilidad macOS distribuida de forma independiente — firmada, notarizada, fuera del App Store"
+        "description": "Utilidad para macOS, próximo lanzamiento fuera del App Store"
       }
     ]
   },
   "projects": {
     "label": "03 / Proyectos",
-    "subheader": "Sistemas en producción. No demos.",
+    "subheader": "Sistemas de clientes en producción y productos propios en desarrollo.",
     "featured": "DESTACADO",
     "live": "Sitio en vivo ↗",
+    "visit": "Ver sitio ↗",
+    "live3dInDev": "EN LÍNEA · 3D EN DEV",
     "inDevelopment": "EN DEV",
     "macosApp": "macOS",
     "deltavis": {
       "title": "DeltaVis",
       "url": "deltavis.app",
       "oneliner": "Plataforma 3D de monitoreo de construcción para ingenieros civiles.",
-      "description": "Carga dos escaneos 3D del mismo sitio de construcción en fechas distintas, los alinea matemáticamente usando el algoritmo Kabsch — Jacobi SVD implementado desde cero, sin librería de álgebra lineal — mide los cambios volumétricos y exporta un reporte PDF profesional. Las apps nativas para iOS y Android permiten capturar directamente en obra. Construido para los flujos de trabajo reales de ingenieros civiles y operadores de drones.",
+      "description": "Carga dos escaneos 3D del mismo sitio de construcción en fechas distintas, los alinea matemáticamente usando el algoritmo Kabsch — Jacobi SVD implementado desde cero, sin librería de álgebra lineal — mide los cambios volumétricos y exporta un reporte PDF profesional. Las apps nativas para capturar en obra, en iOS y Android, también están en desarrollo. Construido para los flujos de trabajo reales de ingenieros civiles y operadores de drones.",
       "tags": [
         "React",
         "Three.js",
@@ -90,13 +87,12 @@
     },
     "opticas": {
       "title": "Ópticas Valverde",
-      "url": "opticas-valverde.web.app",
-      "oneliner": "Ecommerce de óptica con prueba virtual de lentes en 3D y POS multi-sucursal.",
-      "description": "Los clientes exploran lentes con modelos 3D en tiempo real, los prueban virtualmente con WebXR o acceden a un probador virtual con hasta tres monturas cargadas simultáneamente. Detrás del mostrador: POS para múltiples sucursales con inventario compartido, y expedientes de clientes que incluyen prescripciones médicas escaneadas. Apple Pay vía Stripe. Apple Sign-In vía Firebase.",
+      "url": "valverdeopticas.com",
+      "oneliner": "Tienda en línea y POS multi-sucursal para una óptica, con probador 3D de lentes en desarrollo.",
+      "description": "Los clientes compran lentes en línea, y los armazones 3D con probador virtual están en desarrollo. Detrás del mostrador: POS para múltiples sucursales con inventario compartido, y expedientes de clientes que incluyen prescripciones médicas escaneadas. Apple Pay vía Stripe. Apple Sign-In vía Firebase.",
       "tags": [
         "React",
         "Three.js",
-        "WebXR",
         "Firebase",
         "Stripe",
         "Cloudinary"
@@ -106,12 +102,11 @@
       "title": "ScreenBoundary",
       "url": "screenboundary.com",
       "oneliner": "Utilidad macOS que convierte zonas de un monitor físico en pantallas virtuales independientes.",
-      "description": "Dos usos, un solo binario: rescata un monitor dañado trazando zonas sobre el vidrio intacto — cada una se convierte en su propio display con barra de menús, Spaces y pantalla completa nativa. O divide un ultrawide de 34–49″ en 2–3 pantallas reales. Usa una API privada de macOS (CGVirtualDisplay). Firmado con Developer ID, notarizado, con reversión automática integrada. Sin cuenta, sin analíticas.",
+      "description": "Dos usos, un solo binario: rescata un monitor roto o dañado trazando zonas sobre el vidrio intacto mientras el área dañada queda en negro, o divide un ultrawide funcional de 34–49″ en 2–3 pantallas. Usa la API privada CGVirtualDisplay de macOS. Próximo lanzamiento, fuera del App Store.",
       "tags": [
         "Swift",
         "macOS",
-        "CGVirtualDisplay",
-        "Lemon Squeezy"
+        "CGVirtualDisplay"
       ]
     },
     "inProduction": "LIVE"

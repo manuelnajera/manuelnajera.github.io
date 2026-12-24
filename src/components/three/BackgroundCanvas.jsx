@@ -211,6 +211,17 @@ const THEME_CFG = {
   },
 }
 
+// three.js needs WebGL2. The probe context is released right away.
+function hasWebGL() {
+  try {
+    const gl = document.createElement('canvas').getContext('webgl2')
+    gl?.getExtension('WEBGL_lose_context')?.loseContext()
+    return Boolean(gl)
+  } catch {
+    return false
+  }
+}
+
 // ── Component ─────────────────────────────────────────────────────────────────
 export default function BackgroundCanvas() {
   const mountRef   = useRef(null)
@@ -262,7 +273,15 @@ export default function BackgroundCanvas() {
     const refs = refsRef.current
 
     // ── Renderer ──────────────────────────────────────────────────────────
-    const renderer = new THREE.WebGLRenderer({ antialias: !currentMobile, alpha: true })
+    // Without WebGL, leave the mount empty so the CSS background shows
+    if (!hasWebGL()) return
+    let renderer
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: !currentMobile, alpha: true })
+    } catch (error) {
+      console.warn('3D background disabled:', error)
+      return
+    }
     renderer.setSize(window.innerWidth, window.innerHeight)
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, currentMobile ? 1.5 : 2))
     renderer.setClearColor(0x000000, 0)

@@ -58,7 +58,7 @@ public/
 |---|---------|-------------|
 | 01 | Hero | Pantalla completa, malla Three.js, roles con efecto typewriter |
 | 02 | About | Historia + timeline animado (ingeniería civil → software) |
-| 03 | Projects | DeltaVis + InsumosDentalesChiapas — sistemas en producción |
+| 03 | Projects | DeltaVis (en desarrollo) + InsumosDentalesChiapas (en producción) |
 | 04 | Stack | Tres filas de tags de habilidades con glow al entrar en viewport |
 | 05 | Contact | CTAs de LinkedIn y correo |
 
