@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { useScrollAnimation } from '../../hooks/useScrollAnimation.js'
 
-const LINKEDIN_URL = 'https://linkedin.com/in/manuelnajera'
+const LINKEDIN_URL = 'https://www.linkedin.com/in/manuel-a-najera/'
 const EMAIL = 'mailto:manuel.najeraa@gmail.com'
 
 export default function Contact() {

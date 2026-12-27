@@ -18,7 +18,7 @@
   "about": {
     "label": "02 / About",
     "pullQuote": "Civil engineer who crossed into software.",
-    "bio": "I spent years building highway infrastructure — road asset management, construction supervision, maintenance coordination. Then I started automating the paperwork with VBA, then building the tools the industry actually needed.\n\nToday I have two client systems in production and two products of my own in development: a dental commerce platform that records 300+ in-store sales a day; an online optical store with a multi-branch POS and client records, with 3D try-on in development; a macOS utility launching soon; and a 3D construction monitoring platform I build on the side. Web, 3D, iOS, Android, macOS — built from scratch, not assembled from templates.\n\nThe civil engineering background is not incidental. It is why I build software that works in the physical world.",
+    "bio": "I spent more than three years on highways, updating the road asset system, supervising work and coordinating maintenance. I started automating the paperwork with VBA, and then I began building complete systems.\n\nToday I have two client systems in production. One is a platform for a dental supply store that records 300+ in-store sales a day. The other is an online optical store with a multi-branch POS and client records, and its 3D try-on is in development. I'm also building two products of my own: a macOS utility that launches soon and a 3D construction monitoring platform.\n\nI like building and fixing things. I did it on site, and now I do it in software.",
     "timeline": [
       {
         "period": "2015–2018",
@@ -27,11 +27,11 @@
       },
       {
         "period": "2018–2022",
-        "role": "Civil Engineer — Highway Infrastructure",
+        "role": "Civil Engineer, Highway Infrastructure",
         "description": "Road asset management, maintenance coordination, VBA automation"
       },
       {
-        "period": "2021–2024",
+        "period": "2021–2025",
         "role": "Remote Data Analyst, TELUS International",
         "description": "Data quality and analysis for international clients"
       },
@@ -60,7 +60,7 @@
       "title": "DeltaVis",
       "url": "deltavis.app",
       "oneliner": "3D construction monitoring platform for civil engineers.",
-      "description": "Load two 3D scans of the same construction site at different dates, align them mathematically using the Kabsch algorithm — Jacobi SVD implemented from scratch, no linear algebra library — measure volumetric differences, and export a professional PDF report. Native iOS and Android capture apps are also in development. Built for the workflows civil engineers and drone operators actually use.",
+      "description": "Load two 3D scans of the same site from different dates, align them, measure the change in volume and export a PDF report. The alignment uses the Kabsch algorithm with my own Jacobi SVD, without a linear algebra library. Native iOS and Android capture apps are also in development.",
       "tags": [
         "React",
         "Three.js",
@@ -74,8 +74,8 @@
     "insumos": {
       "title": "InsumosDentales Chiapas",
       "url": "insumosdentaleschiapas.com.mx",
-      "oneliner": "A dental supply business runs on this — 300+ daily purchases, 100+ through a physical terminal. In production today.",
-      "description": "Live in production: 100+ registered users, 300+ daily purchases through the POS, over 100 processed through the MercadoPago Point Smart 2 terminal. Dual-channel system: online store with MercadoPago Checkout Pro and a full physical POS. FCM push notifications, loyalty rewards with race condition-safe Firestore transactions, multi-role access, and a complete order fulfillment workflow.",
+      "oneliner": "A dental supply store runs on this every day: 300+ in-store sales, 100+ of them on the card terminal.",
+      "description": "Live in production: 100+ registered users, 300+ in-store sales a day through the POS, over 100 processed through the MercadoPago Point Smart 2 terminal. Dual-channel system: online store with MercadoPago Checkout Pro and a full physical POS. FCM push notifications, loyalty rewards with race condition-safe Firestore transactions, multi-role access, and a complete order fulfillment workflow.",
       "tags": [
         "React",
         "Firebase",
@@ -164,7 +164,7 @@
     "forBusiness": {
       "label": "For businesses",
       "headline": "Need a website, an online store, or a custom system?",
-      "body": "I build production software for real businesses — not templates, not no-code. From the first commit to launch and beyond.",
+      "body": "I build online stores, point of sale and custom systems, from the first version to launch and after.",
       "cta": "Send email ↗"
     },
     "forHiring": {

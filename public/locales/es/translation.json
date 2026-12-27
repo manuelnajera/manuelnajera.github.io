@@ -18,7 +18,7 @@
   "about": {
     "label": "02 / Sobre mí",
     "pullQuote": "Ingeniero civil que cruzó al mundo del software.",
-    "bio": "Pasé años construyendo infraestructura de carreteras — gestión de activos viales, supervisión de obras, coordinación de mantenimiento. Luego empecé a automatizar el papeleo con VBA, y después a construir las herramientas que la industria realmente necesitaba.\n\nHoy tengo dos sistemas de clientes en producción y dos productos propios en desarrollo: una plataforma de comercio dental que registra más de 300 ventas al día en tienda; una óptica en línea con POS multi-sucursal y expedientes de clientes, con probador 3D en desarrollo; una utilidad para macOS de próximo lanzamiento; y una plataforma 3D de monitoreo de construcción en la que trabajo por mi cuenta. Web, 3D, iOS, Android, macOS — construido desde cero, no ensamblado con plantillas.\n\nLa formación en ingeniería civil no es anecdótica. Es por eso que construyo software que funciona en el mundo físico.",
+    "bio": "Trabajé más de tres años en autopistas, actualizando el sistema de gestión de la carretera, supervisando trabajos y coordinando el mantenimiento. Empecé a automatizar el papeleo con VBA y después pasé a construir sistemas completos.\n\nHoy tengo dos sistemas de clientes en producción. Uno es la plataforma de una tienda de insumos dentales que registra más de 300 ventas al día en tienda. El otro es una óptica en línea con POS multi-sucursal y expedientes de clientes, y su probador 3D está en desarrollo. También desarrollo dos productos propios: una utilidad para macOS que lanzo pronto y una plataforma 3D de monitoreo de construcción.\n\nMe gusta construir y arreglar cosas. Lo hice en obra y ahora lo hago con software.",
     "timeline": [
       {
         "period": "2015–2018",
@@ -27,11 +27,11 @@
       },
       {
         "period": "2018–2022",
-        "role": "Ingeniero Civil — Infraestructura Carretera",
+        "role": "Ingeniero Civil, Infraestructura Carretera",
         "description": "Gestión de activos viales, coordinación de mantenimiento, automatización VBA"
       },
       {
-        "period": "2021–2024",
+        "period": "2021–2025",
         "role": "Analista de Datos Remoto, TELUS International",
         "description": "Calidad y análisis de datos para clientes internacionales"
       },
@@ -60,7 +60,7 @@
       "title": "DeltaVis",
       "url": "deltavis.app",
       "oneliner": "Plataforma 3D de monitoreo de construcción para ingenieros civiles.",
-      "description": "Carga dos escaneos 3D del mismo sitio de construcción en fechas distintas, los alinea matemáticamente usando el algoritmo Kabsch — Jacobi SVD implementado desde cero, sin librería de álgebra lineal — mide los cambios volumétricos y exporta un reporte PDF profesional. Las apps nativas para capturar en obra, en iOS y Android, también están en desarrollo. Construido para los flujos de trabajo reales de ingenieros civiles y operadores de drones.",
+      "description": "Carga dos escaneos 3D de la misma obra en fechas distintas, los alinea, mide el cambio de volumen y exporta un reporte en PDF. La alineación usa el algoritmo de Kabsch con mi propia implementación de Jacobi SVD, sin librería de álgebra lineal. Las apps nativas para capturar en obra, en iOS y Android, también están en desarrollo.",
       "tags": [
         "React",
         "Three.js",
@@ -74,8 +74,8 @@
     "insumos": {
       "title": "InsumosDentales Chiapas",
       "url": "insumosdentaleschiapas.com.mx",
-      "oneliner": "Un negocio de insumos dentales opera con esto — más de 300 compras diarias, 100+ con terminal física. En producción hoy.",
-      "description": "En producción: más de 100 usuarios registrados, 300+ compras diarias a través del POS, más de 100 procesadas con la terminal MercadoPago Point Smart 2. Sistema de doble canal: tienda en línea con MercadoPago Checkout Pro y POS físico completo. Notificaciones push FCM, puntos de lealtad con transacciones Firestore seguras ante condiciones de carrera, acceso multi-rol y flujo completo de gestión de pedidos.",
+      "oneliner": "Una tienda de insumos dentales trabaja con esto todos los días: más de 300 ventas en tienda, más de 100 con terminal.",
+      "description": "En producción: más de 100 usuarios registrados, más de 300 ventas al día en tienda a través del POS, más de 100 procesadas con la terminal MercadoPago Point Smart 2. Sistema de doble canal: tienda en línea con MercadoPago Checkout Pro y POS físico completo. Notificaciones push FCM, puntos de lealtad con transacciones Firestore seguras ante condiciones de carrera, acceso multi-rol y flujo completo de gestión de pedidos.",
       "tags": [
         "React",
         "Firebase",
@@ -164,7 +164,7 @@
     "forBusiness": {
       "label": "Para negocios",
       "headline": "¿Necesitas un sitio web, una tienda en línea o un sistema a medida?",
-      "body": "Construyo software de producción para negocios reales — sin plantillas, sin no-code. Desde el primer commit hasta el lanzamiento y más allá.",
+      "body": "Hago tiendas en línea, puntos de venta y sistemas a medida, desde la primera versión hasta el lanzamiento y después.",
       "cta": "Enviar correo ↗"
     },
     "forHiring": {
