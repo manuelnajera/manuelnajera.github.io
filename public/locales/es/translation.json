@@ -31,7 +31,7 @@
         "description": "Gestión de activos viales, coordinación de mantenimiento, automatización VBA"
       },
       {
-        "period": "2021–2024",
+        "period": "2021–2025",
         "role": "Analista de Datos Remoto, TELUS International",
         "description": "Calidad y análisis de datos para clientes internacionales"
       },
@@ -75,7 +75,7 @@
       "title": "InsumosDentales Chiapas",
       "url": "insumosdentaleschiapas.com.mx",
       "oneliner": "Una tienda de insumos dentales trabaja con esto todos los días: más de 300 ventas en tienda, más de 100 con terminal.",
-      "description": "En producción: más de 100 usuarios registrados, 300+ compras diarias a través del POS, más de 100 procesadas con la terminal MercadoPago Point Smart 2. Sistema de doble canal: tienda en línea con MercadoPago Checkout Pro y POS físico completo. Notificaciones push FCM, puntos de lealtad con transacciones Firestore seguras ante condiciones de carrera, acceso multi-rol y flujo completo de gestión de pedidos.",
+      "description": "En producción: más de 100 usuarios registrados, más de 300 ventas al día en tienda a través del POS, más de 100 procesadas con la terminal MercadoPago Point Smart 2. Sistema de doble canal: tienda en línea con MercadoPago Checkout Pro y POS físico completo. Notificaciones push FCM, puntos de lealtad con transacciones Firestore seguras ante condiciones de carrera, acceso multi-rol y flujo completo de gestión de pedidos.",
       "tags": [
         "React",
         "Firebase",

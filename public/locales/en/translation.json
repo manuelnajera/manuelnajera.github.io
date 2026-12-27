@@ -31,7 +31,7 @@
         "description": "Road asset management, maintenance coordination, VBA automation"
       },
       {
-        "period": "2021–2024",
+        "period": "2021–2025",
         "role": "Remote Data Analyst, TELUS International",
         "description": "Data quality and analysis for international clients"
       },
@@ -75,7 +75,7 @@
       "title": "InsumosDentales Chiapas",
       "url": "insumosdentaleschiapas.com.mx",
       "oneliner": "A dental supply store runs on this every day: 300+ in-store sales, 100+ of them on the card terminal.",
-      "description": "Live in production: 100+ registered users, 300+ daily purchases through the POS, over 100 processed through the MercadoPago Point Smart 2 terminal. Dual-channel system: online store with MercadoPago Checkout Pro and a full physical POS. FCM push notifications, loyalty rewards with race condition-safe Firestore transactions, multi-role access, and a complete order fulfillment workflow.",
+      "description": "Live in production: 100+ registered users, 300+ in-store sales a day through the POS, over 100 processed through the MercadoPago Point Smart 2 terminal. Dual-channel system: online store with MercadoPago Checkout Pro and a full physical POS. FCM push notifications, loyalty rewards with race condition-safe Firestore transactions, multi-role access, and a complete order fulfillment workflow.",
       "tags": [
         "React",
         "Firebase",
